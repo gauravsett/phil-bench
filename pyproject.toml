@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phil-bench"
+version = "0.1.0"
+description = "Benchmark measuring alignment of LLM philosophical views to the PhilPapers survey, built on Inspect AI."
+requires-python = ">=3.10"
+dependencies = [
+    "inspect-ai",
+    "beautifulsoup4",
+    "numpy",
+    "scipy",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+phil_bench = ["data/*.json"]
